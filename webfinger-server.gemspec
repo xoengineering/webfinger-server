@@ -2,7 +2,7 @@ require_relative 'lib/webfinger/server/version'
 
 Gem::Specification.new do |spec|
   spec.name     = 'webfinger-server'
-  spec.version  = Webfinger::Server::VERSION
+  spec.version  = WebFinger::Server::VERSION
   spec.authors  = ['Shane Becker']
   spec.email    = ['veganstraightedge@gmail.com']
   spec.homepage = 'https://github.com/xoengineering/webfinger-server'

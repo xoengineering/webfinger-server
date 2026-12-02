@@ -1,12 +1,12 @@
 require 'json'
 require 'rack'
 
-module Webfinger
+module WebFinger
   module Server
     # Rack middleware that serves WebFinger responses per RFC 7033
     #
     # @example
-    #   use Webfinger::Server::Middleware do |resource, request|
+    #   use WebFinger::Server::Middleware do |resource, request|
     #     case resource
     #     when /\Aacct:(.+)@example\.com\z/
     #       { subject: resource, links: [...] }

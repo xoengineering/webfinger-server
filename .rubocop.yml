@@ -58,3 +58,7 @@ RSpec/ExampleLength:
 
 RSpec/MultipleExpectations:
   Enabled: false
+
+RSpec/SpecFilePathFormat:
+  CustomTransform:
+    WebFinger: webfinger

@@ -40,7 +40,7 @@ Rack middleware that serves WebFinger responses:
 require 'webfinger/server'
 
 # config.ru
-use Webfinger::Server::Middleware do |resource, request|
+use WebFinger::Server::Middleware do |resource, request|
   case resource
   when /\Aacct:(.+)@example\.com\z/
     user = User.find_by username: Regexp.last_match(1)
@@ -114,7 +114,7 @@ would return:
 Optional Rack middleware for legacy `/.well-known/host-meta` support:
 
 ```ruby
-use Webfinger::Server::HostMeta, domain: 'example.com'
+use WebFinger::Server::HostMeta, domain: 'example.com'
 ```
 
 Serves both XML (`/.well-known/host-meta`) and JSON (`/.well-known/host-meta.json`)
@@ -126,8 +126,8 @@ responses with LRDD templates pointing to the WebFinger endpoint.
 
 ```ruby
 # config.ru (add before Rails app)
-use Webfinger::Server::HostMeta, domain: 'example.com'
-use Webfinger::Server::Middleware do |resource, _request|
+use WebFinger::Server::HostMeta, domain: 'example.com'
+use WebFinger::Server::Middleware do |resource, _request|
   # Look up resource and return JRD hash or nil
 end
 ```
@@ -138,8 +138,8 @@ end
 require 'sinatra'
 require 'webfinger/server'
 
-use Webfinger::Server::HostMeta, domain: 'example.com'
-use Webfinger::Server::Middleware do |resource, _request|
+use WebFinger::Server::HostMeta, domain: 'example.com'
+use WebFinger::Server::Middleware do |resource, _request|
   # Look up resource and return JRD hash or nil
 end
 ```
@@ -151,8 +151,8 @@ end
 require 'hanami/boot'
 require 'webfinger/server'
 
-use Webfinger::Server::HostMeta, domain: 'example.com'
-use Webfinger::Server::Middleware do |resource, _request|
+use WebFinger::Server::HostMeta, domain: 'example.com'
+use WebFinger::Server::Middleware do |resource, _request|
   # Look up resource and return JRD hash or nil
 end
 
