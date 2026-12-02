@@ -50,7 +50,7 @@ RSpec.describe WebFinger::Server::Middleware do
       expect(last_response.status).to eq 400
 
       body = JSON.parse last_response.body
-      expect(body['error']).to match(/Missing resource/)
+      expect(body['error']).to include('Missing resource')
     end
 
     it 'returns 400 when resource parameter is empty' do
@@ -59,7 +59,7 @@ RSpec.describe WebFinger::Server::Middleware do
       expect(last_response.status).to eq 400
 
       body = JSON.parse last_response.body
-      expect(body['error']).to match(/Invalid resource/)
+      expect(body['error']).to include('Invalid resource')
     end
 
     it 'returns 404 when handler returns nil' do
@@ -68,7 +68,7 @@ RSpec.describe WebFinger::Server::Middleware do
       expect(last_response.status).to eq 404
 
       body = JSON.parse last_response.body
-      expect(body['error']).to match(/not found/)
+      expect(body['error']).to include('not found')
     end
   end
 
