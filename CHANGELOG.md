@@ -7,6 +7,11 @@ and this gem uses to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Rename namespace `Webfinger::Server` to `WebFinger::Server`,
+  matching the `WebFinger` module of the [webfinger](https://github.com/nov/webfinger) client gem
+
 ## [0.1.0] - 2026-02-21
 
 ### Added

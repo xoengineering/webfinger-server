@@ -1,6 +1,6 @@
-module Webfinger
+module WebFinger
   module Server
-    # Base error class for all Webfinger::Server errors
+    # Base error class for all WebFinger::Server errors
     class Error < StandardError; end
   end
 end

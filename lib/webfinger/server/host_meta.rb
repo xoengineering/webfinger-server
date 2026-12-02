@@ -1,13 +1,13 @@
 require 'json'
 require 'rack'
 
-module Webfinger
+module WebFinger
   module Server
     # Rack middleware that serves host-meta responses
     # Provides /.well-known/host-meta (XML) and /.well-known/host-meta.json (JSON)
     #
     # @example
-    #   use Webfinger::Server::HostMeta, domain: 'example.com'
+    #   use WebFinger::Server::HostMeta, domain: 'example.com'
     class HostMeta
       HOST_META_PATH      = '/.well-known/host-meta'.freeze
       HOST_META_JSON_PATH = '/.well-known/host-meta.json'.freeze
